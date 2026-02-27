@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/f5c2c7ee56.js" crossorigin="anonymous"></script>
+    
+    <title>Task</title>
+</head>
+<body>
+  <div id="container">
+    
+    <div id="boxa">
+<div id="navigation">
+      <nav>
+        <h2>Passenger Count</h2>
+        <ul>
+          <li><a href="Pregnant Mother Seats"> Pregnant Mothers Seats</a></li>
+          <li><a href="Disabilities  Seats"> Disabilities Seats</a></li>
+          <li><a href="Utility"> Utility</a></li>
+        </ul>
+      </nav>
+    </div>
+
+      <div class="image"><img src="abus.png" alt="Bus" width="50px" height="50px" ></div>
+        <h2>Passenger Counter App</h2>
+        <div id="lists">
+         <ul>
+            <li>Total Passengers onboard: 0</li>
+            <li>Adults: 0</li>
+            <li>Children: 0</li>
+            <li>Empty Seats: 40</li>
+         </ul>    
+         <button>See Seats Available</button>
+         </div>
+         <img src="abus.png" alt="Bus" width="50px" height="50px" >
+         
+            <form class="form-data">
+
+            <label>Name:</label>
+            <input type="text" name="firstname">
+
+            <label>Phone No:</label>
+            <input type="tel">
+
+            <label>Amount Paid</label>
+            <input type="number">
+
+            <label for="type">Passenger Type: </label>
+            <select id="type" required>
+              <option value=" ">select</option>
+              <option value="adult">Adult</option>
+              <option value="child">Child</option>
+            </select>
+  
+            
+            
+            <label>Select Seats (Excludes Reserved Seats)</label>
+            <select>
+              <option value=""></option>
+              <option>Seat 1</option>
+              <option>Seat 2</option>
+              <option>Seat 3</option>
+              <option>Seat 4</option>
+              <option>Seat 5</option>
+              <option>Seat 6</option>
+              <option>Seat 7</option>      
+              <option>Seat 8</option>
+
+            </select>
+
+            <button>submit</button>
+            <button>reset</button>
+          
+         </form> 
+        
+    
+    </div>
+      <div id="boxb">
+        <h2>Seats For Pregnant Mothers</h2>
+        <p>Seats 1-4 are reserved for pregnant mothers for their comfort and safety</p>
+      </div>
+
+       <div id="boxc">
+        <h2>Seats For Persons With Disabilities</h2>
+        <p>Seats 5-8 are reserved for persons with disabilities.<br> Please ask staff for assistance</p>
+      </div> 
+
+       <div id="boxd">
+        <h2>Important Utilities</h2>
+       <ul><li>Emergency Contact: 0800-123-456</li>
+           <li>Onboard Wi-Fi</li>
+           <li>Restroom Available</li>
+       </ul> 
+      </div>  
+  </div>
+    
+</body>
+</html>

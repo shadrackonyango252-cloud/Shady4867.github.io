@@ -1,0 +1,36 @@
+/*
+selactor= >class, id, tagName(like div), universal 
+attribute = > font, background, color, text, animation, transition, transformation
+value = > 
+*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+
+}
+.name{
+    background-image: url(image/glaton.png);
+     background-clip: text;
+    color: transparent;
+    background-repeat: no-repeat;
+    background-size: 200px 200px;
+}
+.box{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border: 2px;
+    border-style: solid;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border-width: 12px;
+     border-color: palegreen;
+
+}

@@ -1,0 +1,79 @@
+body{
+    background-color: #7fffd4;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    width: 400;
+    height: 800px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     background: linear-gradient(45deg, rgb(8, 8, 117), rgb(88, 88, 228));
+}
+.box1{
+    background: linear-gradient(45deg, #7ff, #70c5d4);
+    height: auto;
+    width: 400px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.box1 img{
+
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+}
+.box1 p{
+    padding: 60px;
+    padding-top: 1%;
+    color: #ffff;
+    margin-bottom: -3rem;
+}
+.box1 ul li{
+    list-style:none ;
+    padding: top 0;
+    color: #ffff;
+    margin-left: -10rem ;
+    
+}
+.box1 h2{
+    background: linear-gradient(45deg, rgb(214, 216, 108),rgb(17, 202, 88));
+    background-clip: text; color: transparent;
+    padding-top: 20px;
+    padding-bottom: -70px;
+}
+  ul li a{
+    color: blueviolet;
+    text-decoration: none;
+    padding-bottom: -50;
+   
+}
+.link{ 
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    margin-left: -15rem; 
+}
+.link a{
+    gap: 40px;
+}
+.box1 h1{
+    background: linear-gradient(45deg, red,yellow);
+    background-clip: text; color: transparent;
+    margin-top: 5rem;
+}
+.fa-brands.fa-facebook{ color: blue; 
+    font-size: 1.5rem;
+}
+.fa-brands.fa-x-twitter{
+    color: rgb(105, 192, 24);
+    font-size: 1.5rem;
+}
+.fa-brands.fa-instagram{
+    color: #0d9656;
+    font-size: 1.5rem;
+}
